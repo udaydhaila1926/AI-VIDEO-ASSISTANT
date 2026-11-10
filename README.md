@@ -386,7 +386,7 @@ git push origin feature-name
 
 # 👨‍💻 Author
 
-**KUNAK MATHIYAN**
+**UDAY SINGH DHAILA**
 
 B.Tech CSE Student
 
